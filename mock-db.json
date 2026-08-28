@@ -1,0 +1,29 @@
+{
+  "users": [],
+  "complaints": [
+    {
+      "id": "demo-draft-001",
+      "user": {
+        "mobile": "9999999999",
+        "name": "Aarav Sharma",
+        "fatherName": "Rakesh Sharma",
+        "email": "aarav.demo@example.com",
+        "address": "Bengaluru, Karnataka",
+        "aadhaarImported": true
+      },
+      "category": "Financial Fraud",
+      "subcategory": "Fraud Call / Vishing",
+      "narrative": "someone called pretending to be from bank and made me scan qr. 36000 inr has been deducted",
+      "description": "The complainant reported an online financial fraud involving fraud call / vishing. The incident occurred on 2026-08-26 at 20:31. A fraud amount of Rs 35000 was transferred through HDFC Bank. Transaction ID or UTR is 123456789012. Incident narrative: someone called pretending to be from bank and made me scan qr. 36000 inr has been deducted",
+      "bank": "HDFC Bank",
+      "transactionId": "123456789012",
+      "transactionDate": "2026-08-26",
+      "incidentTime": "20:31",
+      "amount": "35000",
+      "status": "Acknowledged",
+      "createdAt": "2026-08-28T12:42:21.797Z",
+      "ack": "NCRP-DEMO-21945800",
+      "submittedAt": "2026-08-28T12:44:12.176Z"
+    }
+  ]
+}

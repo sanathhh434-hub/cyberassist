@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: cyberassist-ncrp-demo
+    runtime: node
+    buildCommand: ""
+    startCommand: "node server.js"
+    envVars:
+      - key: NODE_VERSION
+        value: 22

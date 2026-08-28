@@ -1,0 +1,7 @@
+{
+  "name": "cyberassist-hackathon-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Government-style mock prototype for a citizen-first cybercrime financial fraud reporting workflow.",
+  "scripts": {"start":"node server.js"}
+}
