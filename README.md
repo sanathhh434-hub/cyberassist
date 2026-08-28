@@ -1,4 +1,4 @@
-# CyberAssist — NCRP Hackathon Prototype v6
+# CyberAssist — Prototype
 
 A self-contained mock implementation of a citizen-facing financial-fraud reporting journey inspired by the National Cyber Crime Reporting Portal.
 
